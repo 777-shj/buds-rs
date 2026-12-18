@@ -1,0 +1,11 @@
+# 构建产物
+/target/
+**/*.rs.bk
+*.pdb
+*.log
+
+# 本地环境
+.env
+.vscode/
+.idea/
+*.swp
