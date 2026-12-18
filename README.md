@@ -4,13 +4,14 @@
 
 **Redmi Buds 6 青春版（Redmi Buds 6 Lite）的 Windows 桌面控制中心**
 
-用 Rust 从零重写 —— 原生蓝牙协议栈、单 exe、约 3 MB。
+用 Rust 从零重写 —— 原生蓝牙协议栈、单 exe、约 3.4 MB。
 实时电量 · 降噪切换 · 系统托盘常驻 · 双主题界面
 
 [![Rust](https://img.shields.io/badge/Rust-1.80%2B-orange?logo=rust&logoColor=white)](https://www.rust-lang.org/)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?logo=windows&logoColor=white)](#系统要求)
-[![License](https://img.shields.io/badge/License-MIT-green)](#许可证)
-[![Tests](https://img.shields.io/badge/tests-18%20passed-brightgreen)](#测试)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?logo=windows&logoColor=white)](#安装)
+[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+[![Tests](https://img.shields.io/badge/tests-21%20passed-brightgreen)](#测试)
+[![Release](https://img.shields.io/github/v/release/777-shj/buds-rs?label=release)](https://github.com/777-shj/buds-rs/releases)
 
 <img src="docs/screenshot-light.png" alt="浅色主题" width="330">&nbsp;&nbsp;&nbsp;<img src="docs/screenshot-dark.png" alt="暗色主题" width="330">
 
@@ -48,7 +49,7 @@
 
 ### 下载 Release（推荐）
 
-到 [Releases](../../releases) 页面下载最新的 `buds-rs.exe`，双击运行即可。
+到 [Releases](https://github.com/777-shj/buds-rs/releases) 页面下载最新的 `buds-rs.exe`，双击运行即可。
 
 > ⚠️ 请从**非沙箱/非受限目录**运行（如桌面、`%LOCALAPPDATA%`），否则系统可能拒绝创建托盘图标。
 
@@ -134,7 +135,7 @@ src/
 cargo test --bins
 ```
 
-18 个单元测试：协议帧与实机抓包比对、电量解析、降噪读回、整包 146 字节解析、美术光栅器、蓝牙名称匹配等。
+21 个单元测试：协议帧与实机抓包比对、电量解析、降噪读回、整包 146 字节解析、美术光栅器、蒙版、蓝牙名称匹配、开机自启等。
 
 ### 已知限制
 
